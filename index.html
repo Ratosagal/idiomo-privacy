@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Idiomo</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #5c5c5c;
+    --accent: #0284c7;
+    --border: #e2e2e2;
+    --card: #f7f8fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14161a;
+      --fg: #e8e8e8;
+      --muted: #a0a4ab;
+      --accent: #38bdf8;
+      --border: #2c3038;
+      --card: #1c1f25;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2rem 1.25rem 4rem;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 .35rem; }
+  h2 { font-size: 1.2rem; margin: 2.4rem 0 .75rem; padding-top: .6rem; border-top: 1px solid var(--border); }
+  h3 { font-size: 1rem; margin: 1.5rem 0 .4rem; }
+  p, li { color: var(--fg); }
+  .updated { color: var(--muted); font-size: .9rem; margin: 0 0 1.75rem; }
+  .lead { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1rem 1.25rem; }
+  .lead p:first-child { margin-top: 0; }
+  .lead p:last-child { margin-bottom: 0; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .4rem 0; }
+  a { color: var(--accent); }
+  code { background: var(--card); padding: .1rem .35rem; border-radius: 4px; font-size: .9em; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: .93rem; }
+  th, td { text-align: left; padding: .6rem .75rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { font-weight: 600; background: var(--card); }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Política de Privacidade do Idiomo</h1>
+<p class="updated">Última atualização: 4 de agosto de 2026</p>
+
+<div class="lead">
+  <p>O <strong>Idiomo</strong> é um aplicativo de aprendizado de idiomas desenvolvido por <strong>Maicon Tenorio</strong>, pessoa física, doravante “nós”.</p>
+  <p>Em resumo: <strong>não vendemos seus dados, não exibimos anúncios e não usamos ferramentas de análise ou rastreamento.</strong> Seu progresso de estudo fica salvo apenas no seu aparelho. Os únicos dados que saem do seu dispositivo são as mensagens que você envia ao Tutor IA e ao Suporte, e — dependendo do seu aparelho — o áudio de voz processado pelo reconhecimento de fala do Android.</p>
+</div>
+
+<h2>1. Resumo dos dados</h2>
+
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>Dado</th><th>Para quê</th><th>Sai do aparelho?</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Áudio do microfone</td><td>Avaliar sua pronúncia nos exercícios de fala</td><td>Depende do reconhecedor de voz do aparelho — veja o item 2.1</td></tr>
+    <tr><td>Mensagens do Tutor IA e do Suporte</td><td>Gerar as respostas do chat</td><td>Sim — enviadas ao Google (Gemini)</td></tr>
+    <tr><td>Progresso de estudo (XP, streak, lições)</td><td>Salvar seu avanço no app</td><td>Não</td></tr>
+    <tr><td>Perfil do Google Play Jogos</td><td>Exibir seu nome e avatar no perfil (opcional)</td><td>Fornecido pelo Google, mediante seu login</td></tr>
+    <tr><td>Endereço IP</td><td>Baixar os modelos de reconhecimento de voz</td><td>Visível ao servidor de download</td></tr>
+    <tr><td>Lembretes de estudo</td><td>Notificações locais</td><td>Não</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>2. Dados que o aplicativo trata</h2>
+
+<h3>2.1 Áudio do microfone</h3>
+<p>Nos exercícios de pronúncia e no Modo Praticar da Conversação, o app solicita a permissão de <strong>microfone</strong> para captar sua fala e compará-la com a pronúncia esperada, gerando uma nota de similaridade.</p>
+<ul>
+  <li>O app <strong>não grava, não armazena e não envia</strong> arquivos de áudio para servidores nossos. Não mantemos nenhuma gravação da sua voz.</li>
+  <li>O áudio é processado de duas formas, conforme o exercício e o aparelho: por um <strong>modelo offline (Vosk)</strong> que roda inteiramente no seu dispositivo, ou pelo <strong>serviço de reconhecimento de fala do próprio Android</strong>.</li>
+  <li>No segundo caso, o processamento é feito pelo aplicativo de reconhecimento de voz instalado no seu aparelho (normalmente o do Google). Dependendo do modelo do aparelho e das suas configurações, esse serviço pode processar o áudio na nuvem, e nesse caso o tratamento é regido pela política de privacidade do fabricante do serviço, não pela nossa.</li>
+  <li>A captura só ocorre enquanto você mantém um exercício de fala ativo. Você pode negar ou revogar a permissão a qualquer momento em <em>Configurações &gt; Apps &gt; Idiomo &gt; Permissões</em> — as demais funções do app continuam funcionando normalmente.</li>
+</ul>
+
+<h3>2.2 Mensagens do Tutor IA e do Suporte</h3>
+<p>O app tem duas telas de chat: o <strong>Tutor IA</strong> (conversação livre no idioma estudado) e o <strong>Suporte</strong> (dúvidas sobre o uso do app).</p>
+<ul>
+  <li>O texto que você digita nessas telas é enviado ao serviço <strong>Firebase AI Logic</strong>, do Google, que utiliza o modelo <strong>Gemini</strong> para gerar a resposta. Sem isso, o recurso não funciona.</li>
+  <li>Enviamos apenas o texto da sua mensagem e o histórico da conversa em andamento. Não anexamos seu nome, e-mail, identificadores do aparelho ou qualquer dado de conta.</li>
+  <li>O histórico da conversa existe apenas enquanto a tela está aberta. Ao sair do chat, ele é descartado — <strong>não guardamos suas conversas</strong>.</li>
+  <li>O tratamento pelo Google segue os <a href="https://firebase.google.com/terms" target="_blank" rel="noopener">Termos do Firebase</a> e a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</li>
+  <li><strong>Recomendação:</strong> não digite dados pessoais sensíveis (documentos, senhas, dados bancários, informações de saúde) nas telas de chat. Elas existem para praticar idioma e tirar dúvidas sobre o app.</li>
+</ul>
+
+<h3>2.3 Progresso de estudo</h3>
+<p>O app salva localmente, no armazenamento privado do aplicativo no seu aparelho: lições, leituras e conversações concluídas, XP acumulado, sequência de dias de estudo (streak), meta diária, histórico semanal, idioma escolhido e os dados da revisão espaçada.</p>
+<ul>
+  <li>Essas informações <strong>não são enviadas a nenhum servidor</strong> e não são acessíveis por nós.</li>
+  <li>Elas são apagadas quando você limpa os dados do app ou o desinstala.</li>
+</ul>
+
+<h3>2.4 Google Play Jogos (opcional)</h3>
+<p>Na tela “Meu Perfil” você pode, se quiser, entrar com o <strong>Google Play Jogos</strong>. Se fizer isso, o app recebe do Google o seu <strong>nome de exibição, identificador de jogador e imagem de avatar</strong>, usados apenas para mostrar seu perfil dentro do app.</p>
+<ul>
+  <li>O login é <strong>totalmente opcional</strong> — todo o app funciona sem ele.</li>
+  <li>Não recebemos sua senha nem o conteúdo da sua Conta Google.</li>
+  <li>Esse serviço é operado pelo Google e regido pela <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>. Você pode desvincular o app em <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
+</ul>
+
+<h3>2.5 Download dos modelos de voz</h3>
+<p>Para o reconhecimento de fala offline, o app baixa modelos de voz do servidor público da Alpha Cephei (<code>alphacephei.com</code>). Como em qualquer acesso à internet, esse servidor consegue ver o <strong>endereço IP</strong> do seu aparelho no momento do download. Não enviamos nenhum dado seu junto com a requisição, e os modelos ficam salvos no seu aparelho para uso offline.</p>
+
+<h3>2.6 Notificações</h3>
+<p>Se você permitir, o app envia <strong>lembretes locais de estudo</strong>, agendados no próprio aparelho. Não usamos notificações push, não temos servidor de mensagens e ninguém fora do seu dispositivo é acionado para isso. A permissão pode ser revogada nas configurações do Android.</p>
+
+<h2>3. O que o app não faz</h2>
+<ul>
+  <li>Não exibe anúncios e não integra redes de publicidade.</li>
+  <li>Não usa ferramentas de análise, métricas de uso ou relatório de falhas (não há Google Analytics, Firebase Analytics nem Crashlytics).</li>
+  <li>Não rastreia você entre aplicativos ou sites, e não cria perfis de publicidade.</li>
+  <li>Não coleta sua localização, agenda, contatos, fotos, arquivos, SMS ou lista de aplicativos instalados.</li>
+  <li>Não pede cadastro, e-mail ou senha para funcionar.</li>
+  <li><strong>Não vende, aluga nem comercializa dados pessoais</strong> sob nenhuma hipótese.</li>
+</ul>
+
+<h2>4. Compartilhamento com terceiros</h2>
+<p>Compartilhamos dados apenas com os prestadores de serviço estritamente necessários para os recursos descritos acima:</p>
+<ul>
+  <li><strong>Google (Firebase AI Logic / Gemini)</strong> — processa as mensagens do Tutor IA e do Suporte. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política</a></li>
+  <li><strong>Google (Play Jogos)</strong> — autenticação opcional e dados de perfil de jogador. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política</a></li>
+  <li><strong>Alpha Cephei</strong> — hospedagem dos modelos de reconhecimento de voz offline. <a href="https://alphacephei.com/" target="_blank" rel="noopener">Site</a></li>
+  <li><strong>Serviço de reconhecimento de fala do seu aparelho</strong> — quando aplicável, conforme o item 2.1. Regido pela política do fabricante do serviço.</li>
+</ul>
+<p>Fora isso, só divulgaríamos informações se formos legalmente obrigados por ordem de autoridade competente.</p>
+
+<h2>5. Retenção e exclusão de dados</h2>
+<ul>
+  <li><strong>Não mantemos servidores nem bancos de dados com informações de usuários.</strong> Não há conta a ser excluída junto a nós.</li>
+  <li>Seu progresso fica no aparelho e é apagado ao limpar os dados do app (<em>Configurações &gt; Apps &gt; Idiomo &gt; Armazenamento &gt; Limpar dados</em>) ou ao desinstalá-lo.</li>
+  <li>As mensagens de chat não são armazenadas por nós; para o tratamento do lado do Google, consulte a política do Google indicada acima.</li>
+  <li>Para desvincular o Google Play Jogos, use <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
+</ul>
+
+<h2>6. Segurança</h2>
+<p>Toda a comunicação do app com serviços externos usa conexões criptografadas (HTTPS/TLS). Os dados de progresso são gravados no armazenamento privado do aplicativo, acessível apenas a ele. Como não operamos servidores com dados de usuários, não há bases de dados nossas expostas a vazamento.</p>
+
+<h2>7. Crianças</h2>
+<p>O aplicativo é de uso geral e não é direcionado a crianças menores de 13 anos. Não coletamos intencionalmente dados de crianças. Se você é responsável e acredita que uma criança sob sua tutela forneceu dados pessoais por meio do app, entre em contato conosco pelo e-mail abaixo e adotaremos as providências cabíveis.</p>
+
+<h2>8. Seus direitos</h2>
+<p>Conforme a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018) e, quando aplicável, o Regulamento Geral de Proteção de Dados (GDPR), você tem direito a confirmação de tratamento, acesso, correção, anonimização, portabilidade, eliminação e revogação de consentimento quanto aos seus dados pessoais.</p>
+<p>Como o app não mantém dados pessoais em servidores nossos, a maior parte desses direitos é exercida diretamente no seu aparelho (limpando os dados do app) ou junto ao Google, no caso dos serviços descritos no item 4. Para qualquer solicitação ou dúvida, escreva para o e-mail de contato — responderemos em até 15 dias.</p>
+
+<h2>9. Alterações desta política</h2>
+<p>Podemos atualizar esta política para refletir mudanças no aplicativo ou na legislação. A data da “Última atualização” no topo indica a versão vigente. Alterações relevantes serão comunicadas na descrição do app na Google Play.</p>
+
+<h2>10. Contato</h2>
+<p>Dúvidas, solicitações ou pedidos relacionados a privacidade e proteção de dados:</p>
+<ul>
+  <li><strong>Responsável:</strong> Maicon Tenorio</li>
+  <li><strong>E-mail:</strong> <a href="mailto:maicontenorio11@gmail.com">maicontenorio11@gmail.com</a></li>
+</ul>
+
+<footer>
+  Idiomo — Política de Privacidade · Vigente desde 4 de agosto de 2026
+</footer>
+
+</main>
+</body>
+</html>
